@@ -9,10 +9,9 @@
 
 ### 👨‍💻 About me
 
-I build business software that runs in production: multi-tenant SaaS platforms, ERP systems, HR & payroll, point of sale, and workflow automation.
+I build business software: multi-tenant SaaS platforms, ERP systems, HR & payroll, point of sale, and workflow automation.
 
-- 🏢 **Senior Full Stack Developer** at **Capelli Sport** (since June 2025)
-- 🧩 Previously **ERP Developer** at Wizard Solutions and Motakamila Group (Frappe / ERPNext)
+- 🏢 **Senior Full Stack Developer** with an ERP background (Frappe / ERPNext)
 - 🚀 Founder of **[NextGenLB](https://nextgenlb.io)**, a multi-app business platform for SMEs
 - 🤝 Available for freelance: SaaS builds, ERP customization, APIs, integrations and automation
 
@@ -48,13 +47,13 @@ I build business software that runs in production: multi-tenant SaaS platforms, 
 | Project | What it does | Stack |
 |---|---|---|
 | **[NextGenLB](https://nextgenlb.io)** | Multi-tenant SaaS bundling several business apps under one account | Laravel, MySQL |
-| **HRMS & Payroll** | HR management with a payroll module, running in production | Laravel |
+| **HRMS & Payroll** | HR management with a payroll module | Laravel |
 | **POS System** | Point of sale with sales, returns and customer receivables | Laravel |
 | **Notification Hub** | Central service that collects and routes notifications from other apps | Laravel |
 | **WhatsApp Ticketing** | Support tickets created and answered over WhatsApp | Laravel |
 | **Facial Recognition Attendance** | Employee check-in by face recognition | Python |
 
-> Most of my client and production work lives in private repositories. Happy to walk through the architecture or give a demo on request.
+> Most of my client work lives in private repositories. Happy to walk through the architecture or give a demo on request.
 
 ---
 
